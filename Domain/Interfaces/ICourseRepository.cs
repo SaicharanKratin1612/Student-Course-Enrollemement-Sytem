@@ -1,0 +1,10 @@
+using Domain.Entities;
+
+namespace Domain.Interfaces;
+
+public interface ICourseRepository
+{
+    void Add(Course course);
+    Course GetById(int id);
+    IEnumerable<Course> GetAll();
+}
